@@ -1,0 +1,135 @@
+.expense-list {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.expense-list h3 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.expense-list-empty {
+  background: white;
+  border-radius: 12px;
+  padding: 60px 30px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.expense-list-empty p {
+  color: #999;
+  font-size: 16px;
+}
+
+.expense-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.expense-item {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.expense-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.expense-item.income {
+  border-left-color: #4caf50;
+}
+
+.expense-icon {
+  font-size: 32px;
+  margin-right: 20px;
+}
+
+.expense-details {
+  flex: 1;
+}
+
+.expense-details h4 {
+  margin-bottom: 5px;
+  color: #333;
+  font-size: 16px;
+}
+
+.expense-meta {
+  color: #999;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.expense-description {
+  color: #666;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.expense-amount {
+  margin-right: 20px;
+}
+
+.expense-amount span {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.expense-amount span.expense {
+  color: #f44336;
+}
+
+.expense-amount span.income {
+  color: #4caf50;
+}
+
+.expense-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-edit,
+.btn-delete {
+  padding: 8px 12px;
+  background: white;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.btn-edit:hover {
+  background: #e3f2fd;
+}
+
+.btn-delete:hover {
+  background: #ffebee;
+}
+
+@media (max-width: 768px) {
+  .expense-item {
+    flex-wrap: wrap;
+  }
+
+  .expense-icon {
+    margin-right: 15px;
+  }
+
+  .expense-amount {
+    margin-right: 15px;
+  }
+
+  .expense-actions {
+    width: 100%;
+    margin-top: 15px;
+    justify-content: flex-end;
+  }
+}
